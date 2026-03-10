@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4 Practice1</title>
+</head>
+<style>
+
+</style>
+<body>
+    <h1>Javascript Conditional Statements</h1>
+
+    <input type="text" class="form-control" id="electricity" placeholder="type here...">
+    <button class="btn-btn-info" onclick="checkelectricity()">Check</button>
+
+    <script>
+        function checkelectricity(){ 
+        var kwh = document.getElementById("electricity").value;
+        let cat1 = "Lifeline Consumer";
+
+        if (isNaN(kwh) || kwh < 0) {
+            alert("Please input a valid number.");
+        }
+       else if(kwh <= 100){
+            alert(cat1 + ": You have a discounted rate.");
+        }
+        else if(kwh <= 200) {
+            alert(cat1 + ": You have a normal residential rate.");
+        }
+        else if(kwh <= 300) {
+            alert(cat1 + ": You have a typical elictricity usage.");
+        }
+        else if(kwh <= 500) {
+            alert(cat1 + ": You have a higher electricity usage.");
+        }
+        else if(kwh <= 1000) {
+            alert(cat1 + ": You're a heavy electricity user.");
+        }
+        
+    }
+
+   
+
+    </script>
+</body>
+</html>
